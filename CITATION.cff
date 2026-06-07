@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and the associated paper when available."
+title: "Ocular Rigid Registration"
+type: software
+version: 0.1.0
+date-released: 2026-06-07
+license: MIT

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocular-rigid-registration"
+version = "0.1.0"
+description = "Subject-level cross-validation and rigid label propagation for dynamic ocular MRI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Ocular Rigid Registration Contributors"}]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "nibabel>=5.1",
+  "tqdm>=4.66",
+  "torch>=2.1"
+]
+
+[project.scripts]
+ocular-rigid = "ocular_rigid_registration.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
